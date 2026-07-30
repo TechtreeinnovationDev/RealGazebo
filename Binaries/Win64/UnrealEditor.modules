@@ -1,0 +1,10 @@
+{
+	"BuildId": "47537391",
+	"Modules": 
+	{
+		"RealGazebo": "UnrealEditor-RealGazebo.dll",
+		"RealGazeboBridge": "UnrealEditor-RealGazeboBridge.dll",
+		"RealGazeboStreaming": "UnrealEditor-RealGazeboStreaming.dll",
+		"RealGazeboUI": "UnrealEditor-RealGazeboUI.dll"
+	}
+}
